@@ -1,0 +1,379 @@
+:root {
+    /* Tema Claro - Verde Água */
+    --primary-color: #00c4b4; /* Seu verde água inicial, vibrante */
+    --secondary-color: #008f82; /* Um verde água um pouco mais escuro para hover */
+    --background-color: #ffffff;
+    --text-color: #333333;
+    --card-background: #f0fdfa; /* Quase branco, levemente verde */
+    --border-radius: 8px;
+    --shadow-light: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Tema Escuro - Verde Água */
+.dark-mode {
+    --primary-color: #38c1a7; /* Um verde água mais claro para destaque no escuro */
+    --secondary-color: #008f82; 
+    --background-color: #1a2e2d; /* Verde escuro sutil */
+    --text-color: #e4e4e4;
+    --card-background: #2a3e3d;
+    --shadow-light: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.7;
+    transition: background-color 0.5s, color 0.5s;
+}
+
+/* Container de Conteúdo */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px; /* Garante padding em todos os lados */
+}
+
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: var(--secondary-color);
+}
+
+/* --- HEADER e NAV --- */
+
+header {
+    background-color: var(--card-background);
+    box-shadow: var(--shadow-light);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    margin-left: 20px;
+    font-weight: 500;
+    padding: 5px 10px;
+    border-radius: var(--border-radius);
+    color: var(--text-color);
+    white-space: nowrap; /* Evita quebra de linha nos links de navegação */
+}
+
+nav a:hover, nav a.active {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* Botão de Tema */
+#theme-toggle {
+    background: none;
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+    cursor: pointer;
+    padding: 8px 12px;
+    border-radius: 50%;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+#theme-toggle:hover {
+    background-color: var(--primary-color);
+    color: var(--background-color);
+}
+
+
+/* --- SEÇÕES DE CONTEÚDO --- */
+
+.content-section {
+    padding: 60px 0;
+    border-bottom: 1px solid var(--card-background);
+}
+
+.content-section:last-child {
+    border-bottom: none;
+}
+
+h2 {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 30px;
+    border-left: 4px solid var(--primary-color);
+    padding-left: 10px;
+}
+
+/* --- HERO SECTION --- */
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 0;
+    gap: 40px;
+}
+
+.hero-text h1 {
+    font-size: 3.5rem;
+    margin: 5px 0;
+    color: var(--text-color);
+}
+
+.role-text {
+    font-size: 1.8rem;
+    font-weight: 300;
+    margin-bottom: 15px;
+}
+
+.role-text .highlight {
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.tagline {
+    font-size: 1.1rem;
+    color: var(--secondary-color);
+    margin-bottom: 30px;
+}
+
+.profile-pic {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--primary-color);
+    box-shadow: 0 0 20px rgba(0, 196, 180, 0.3);
+}
+
+.hero-actions {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    padding: 10px 20px;
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.primary-btn {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.primary-btn:hover {
+    background-color: var(--secondary-color);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 196, 180, 0.4);
+}
+
+.secondary-btn {
+    background: none;
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+}
+
+.secondary-btn:hover {
+    background-color: var(--primary-color);
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* --- HABILIDADES --- */
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill-item {
+    background-color: var(--card-background);
+    padding: 10px 15px;
+    border-radius: var(--border-radius);
+    border: 1px solid var(--primary-color);
+    font-weight: 500;
+}
+
+/* --- PROJETOS --- */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: var(--card-background);
+    border-radius: var(--border-radius);
+    padding: 25px;
+    box-shadow: var(--shadow-light);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.project-link {
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+/* --- CONTATO --- */
+.contact-list {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-list li {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.contact-list li a {
+    margin-left: 10px;
+}
+
+/* --- FOOTER --- */
+footer {
+    background: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* ======================================= */
+/* MEDIA QUERIES (RESPONSIVIDADE) */
+/* ======================================= */
+
+/* 1. Telas Médias (Tablets) - Max-width: 900px */
+@media (max-width: 900px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    /* Reduz o espaçamento geral */
+    .content-section {
+        padding: 40px 0;
+    }
+    
+    /* Ajusta tamanho dos títulos */
+    h2 {
+        font-size: 1.8rem;
+    }
+
+    /* Ajusta o grid de projetos para colunas menores */
+    .projects-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 20px;
+    }
+}
+
+
+/* 2. Telas Pequenas (Celulares) - Max-width: 768px */
+@media (max-width: 768px) {
+    
+    /* HERO SECTION: Muda para layout de coluna única */
+    .hero-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 0;
+        gap: 30px;
+    }
+
+    .hero-image {
+        order: -1; /* Move a imagem para cima da descrição */
+    }
+
+    .profile-pic {
+        width: 200px;
+        height: 200px;
+    }
+    
+    /* Tipografia menor para celular */
+    .hero-text h1 {
+        font-size: 2.5rem;
+    }
+
+    .role-text {
+        font-size: 1.5rem;
+    }
+    
+    .hero-actions {
+        justify-content: center;
+    }
+
+    .btn {
+        flex-grow: 1; /* Faz os botões ocuparem mais espaço */
+    }
+
+    /* NAVEGAÇÃO: Centraliza e reduz o espaçamento */
+    nav {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap; /* Permite que os links quebrem a linha se necessário */
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 0;
+        padding: 5px 8px;
+        font-size: 0.9rem;
+    }
+
+    /* Habilidades */
+    .skill-item {
+        font-size: 0.9rem;
+        padding: 8px 12px;
+    }
+}
+
+/* 3. Telas Muito Pequenas (Celulares menores) - Max-width: 480px */
+@media (max-width: 480px) {
+    
+    /* Oculta a navegação no topo em telas muito pequenas para dar foco ao conteúdo */
+    /* Alternativa: usar um menu hamburger (requer mais JS) */
+    nav {
+        display: none; 
+    }
+    
+    /* Ajusta o grid de projetos para coluna única */
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+
+    .hero-actions {
+        flex-direction: column; /* Coloca botões um embaixo do outro */
+    }
+
+    .btn {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
