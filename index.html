@@ -1,146 +1,354 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfólio | Nicole Cafalloni - Front-End</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link rel="stylesheet" href="./css/style.css">
-</head>
-<body>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
     <header>
-        <div class="container header-content">
-            <nav>
-                <a href="#sobre">Sobre</a>
-                <a href="#habilidades">Habilidades</a>
-                <a href="#projetos">Projetos</a>
-                <a href="#contato">Contato</a>
-            </nav>
-            <button id="theme-toggle" aria-label="Alternar tema">
-                <i class="fas fa-moon"></i>
-            </button>
-        </div>
+      <div class="container header-content">
+        <nav>
+          <a href="#sobre">Sobre</a>
+          <a href="#habilidades">Habilidades</a>
+          <a href="#projetos">Projetos</a>
+          <a href="#contato">Contato</a>
+        </nav>
+        <button id="theme-toggle" aria-label="Alternar tema">
+          <i class="fas fa-moon"></i>
+        </button>
+      </div>
     </header>
 
     <main class="container">
-        <section id="hero" class="hero-section">
-            <div class="hero-text">
-                <p class="greeting">Olá, eu sou</p>
-                <h1>Nicole Cafalloni</h1>
-                <p class="role-text">Desenvolvedora <span id="typing-text" class="highlight">Front-End</span></p>
-                <p class="tagline">Transformando ideias em interfaces modernas, acessíveis e performáticas.</p>
-                <div class="hero-actions">
-                    <a href="#contato" class="btn primary-btn">Fale Comigo</a>
-                    <a href="https://github.com/nicolecafalloni" target="_blank" class="btn secondary-btn">
-                        <i class="fab fa-github"></i> GitHub
-                    </a>
-                </div>
-            </div>
-            <div class="hero-image">
-                <img src="./img/fotoNicole.png" alt="Foto de Perfil de Nicole Cafalloni" class="profile-pic">
-            </div>
-        </section>
+      <section id="hero" class="hero-section">
+        <div class="hero-text">
+          <p class="greeting">Olá, eu sou</p>
+          <h1>Nicole Cafalloni</h1>
+          <p class="role-text">
+            Desenvolvedora
+            <span id="typing-text" class="highlight">Front-End</span>
+          </p>
+          <p class="tagline">
+            Transformando ideias em interfaces modernas, acessíveis e
+            performáticas.
+          </p>
+          <div class="hero-actions">
+            <a href="#contato" class="btn primary-btn">Fale Comigo</a>
+            <a
+              href="https://github.com/nicolecafalloni"
+              target="_blank"
+              class="btn secondary-btn"
+            >
+              <i class="fab fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img
+            src="./img/fotoNicole.png"
+            alt="Foto de Perfil de Nicole Cafalloni"
+            class="profile-pic"
+          />
+        </div>
+      </section>
 
-        <section id="sobre" class="content-section">
-            <h2><i class="fas fa-user-circle"></i> Sobre Mim</h2>
-            <p>Prazer, me chamo Nicole Cafalloni! Sou desenvolvedora Front-End, formada pela Escola e Faculdade SENAI Taubaté Félix Guisar, apaixonada por criar experiências digitais que conectam tecnologia e design. Minha área é o desenvolvimento Front-End, onde transformo ideias em interfaces modernas, acessíveis, responsivas e visualmente atraentes, sempre priorizando a experiência do usuário. Estou em constante evolução, buscando aperfeiçoar minhas habilidades e desenvolver projetos que unam inovação, criatividade e performance.</p>
-        </section>
-        
-        <section id="habilidades" class="content-section">
-            <h2><i class="fas fa-code"></i> Habilidades & Stack</h2>
-            <div class="skills-grid">
-                <div class="skill-item">HTML & CSS</div>
-                <div class="skill-item">JavaScript</div>
-                <div class="skill-item">Git & GitHub</div>
-                <div class="skill-item">Design Responsivo</div>
-                <div class="skill-item">Acessibilidade</div>
-                <div class="skill-item">Otimização de Performance</div>
-            </div>
-        </section>
+      <section id="sobre" class="content-section">
+        <h2><i class="fas fa-user-circle"></i> Sobre Mim</h2>
+        <p>
+          Prazer, me chamo Nicole Cafalloni! Sou desenvolvedora Front-End,
+          formada pela Escola e Faculdade SENAI Taubaté Félix Guisar, apaixonada
+          por criar experiências digitais que conectam tecnologia e design.
+          Minha área é o desenvolvimento Front-End, onde transformo ideias em
+          interfaces modernas, acessíveis, responsivas e visualmente atraentes,
+          sempre priorizando a experiência do usuário. Estou em constante
+          evolução, buscando aperfeiçoar minhas habilidades e desenvolver
+          projetos que unam inovação, criatividade e performance.
+        </p>
+      </section>
 
-        <section id="projetos" class="content-section">
-            <h2><i class="fas fa-laptop-code"></i> Projetos em Destaque</h2>
-            <div class="projects-grid">
-                <article class="card">
-                    <h3>SESI COMUNICA</h3>
-                    <p>O SESI COMUNICA é uma plataforma que otimiza a comunicação entre escola, responsáveis, administradores e professores...</p>
-                    <a href="https://github.com/CibelySantos/sesi_comunica" target="_blank" class="project-link">
-                        Ver Repositório <i class="fas fa-external-link-alt"></i>
-                    </a>
-                </article>
+      <section id="habilidades" class="content-section">
+        <h2><i class="fas fa-code"></i> Habilidades & Stack</h2>
+        <div class="skills-grid">
+          <div class="skill-item">HTML & CSS</div>
+          <div class="skill-item">JavaScript</div>
+          <div class="skill-item">Git & GitHub</div>
+          <div class="skill-item">Design Responsivo</div>
+          <div class="skill-item">Acessibilidade</div>
+          <div class="skill-item">Otimização de Performance</div>
+        </div>
+      </section>
 
-                <article class="card">
-                    <h3>LJ LUMENCS</h3>
-                    <p>Site institucional projetado para apresentar a empresa de gestão de licitações, facilitando o contato direto via WhatsApp...</p>
-                    <a href="https://nicolecafalloni.github.io/ljlumencs/" target="_blank" class="project-link">
-                        Ver Online <i class="fas fa-external-link-alt"></i>
-                    </a>
-                </article>
+      <section id="projetos" class="content-section">
+        <h2><i class="fas fa-laptop-code"></i> Projetos em Destaque</h2>
+        <div class="projects-grid">
+          <article class="card">
+            <h3>SESI COMUNICA</h3>
+            <p>
+              O SESI COMUNICA é uma plataforma que otimiza a comunicação entre
+              escola, responsáveis, administradores e professores...
+            </p>
+            <a
+              href="https://github.com/CibelySantos/sesi_comunica"
+              target="_blank"
+              class="project-link"
+            >
+              Ver Repositório <i class="fas fa-external-link-alt"></i>
+            </a>
+          </article>
 
-                <article class="card">
-                    <h3>HEALTHGUARD (Landing Page)</h3>
-                    <p>Landing page para o app de monitoramento de vacinas. Conecta usuários e gestores, integrando saúde e tecnologia...</p>
-                    <a href="https://nicolecafalloni.github.io/landing_page_HealthGuard/" target="_blank" class="project-link">
-                        Ver Online <i class="fas fa-external-link-alt"></i>
-                    </a>
-                </article>
+          <article class="card">
+            <h3>LJ LUMENCS</h3>
+            <p>
+              Site institucional projetado para apresentar a empresa de gestão
+              de licitações, facilitando o contato direto via WhatsApp...
+            </p>
+            <a
+              href="https://nicolecafalloni.github.io/ljlumencs/"
+              target="_blank"
+              class="project-link"
+            >
+              Ver Online <i class="fas fa-external-link-alt"></i>
+            </a>
+          </article>
 
-                
-                <article class="card">
-                    <h3>OLIE´S SPORTS</h3>
-                    <p>OLIE’S é um aplicativo de e-commerce voltado para artigos esportivos. Permite que os usuários naveguem, escolham e comprem produtos de forma rápida e segura...</p>
-                    <a href="https://github.com/JacquysBarbosadaSilva/Olies-sports" target="_blank" class="project-link">
-                        Ver Repositório <i class="fas fa-external-link-alt"></i>
-                    </a>
-                </article>
-                
-                <article class="card">
-                    <h3>HEALTHGUARD</h3>
-                    <p>HealthGuard é um aplicativo para monitoramento de vacinas em postos de saúde e hospitais. Permite que usuários acompanhem o status de imunização...</p>
-                    <a href="https://github.com/victorkoba/healthguard" target="_blank" class="project-link">
-                         Ver Repositório <i class="fas fa-external-link-alt"></i>
-                    </a>
-                </article>
+          <article class="card">
+            <h3>HEALTHGUARD (Landing Page)</h3>
+            <p>
+              Landing page para o app de monitoramento de vacinas. Conecta
+              usuários e gestores, integrando saúde e tecnologia...
+            </p>
+            <a
+              href="https://nicolecafalloni.github.io/landing_page_HealthGuard/"
+              target="_blank"
+              class="project-link"
+            >
+              Ver Online <i class="fas fa-external-link-alt"></i>
+            </a>
+          </article>
 
-                <article class="card">
-                    <h3>HARVESTINC</h3>
-                    <p>HarvestInc é uma plataforma voltada para a indústria do agronegócio, que permite o monitoramento de rações, insumos e processos produtivos. Oferece aos gestores ferramentas para acompanhar estoques...</p>
-                    <a href="https://github.com/JacquysBarbosadaSilva/HarvestInc" target="_blank" class="project-link">
-                         Ver Repositório <i class="fas fa-external-link-alt"></i>
-                    </a>
-                </article>
+          <article class="card">
+            <h3>OLIE´S SPORTS</h3>
+            <p>
+              OLIE’S é um aplicativo de e-commerce voltado para artigos
+              esportivos. Permite que os usuários naveguem, escolham e comprem
+              produtos de forma rápida e segura...
+            </p>
+            <a
+              href="https://github.com/JacquysBarbosadaSilva/Olies-sports"
+              target="_blank"
+              class="project-link"
+            >
+              Ver Repositório <i class="fas fa-external-link-alt"></i>
+            </a>
+          </article>
 
+          <article class="card">
+            <h3>HEALTHGUARD</h3>
+            <p>
+              HealthGuard é um aplicativo para monitoramento de vacinas em
+              postos de saúde e hospitais. Permite que usuários acompanhem o
+              status de imunização...
+            </p>
+            <a
+              href="https://github.com/victorkoba/healthguard"
+              target="_blank"
+              class="project-link"
+            >
+              Ver Repositório <i class="fas fa-external-link-alt"></i>
+            </a>
+          </article>
 
-            </div>
-        </section>
+          <article class="card">
+            <h3>HARVESTINC</h3>
+            <p>
+              HarvestInc é uma plataforma voltada para a indústria do
+              agronegócio, que permite o monitoramento de rações, insumos e
+              processos produtivos. Oferece aos gestores ferramentas para
+              acompanhar estoques...
+            </p>
+            <a
+              href="https://github.com/JacquysBarbosadaSilva/HarvestInc"
+              target="_blank"
+              class="project-link"
+            >
+              Ver Repositório <i class="fas fa-external-link-alt"></i>
+            </a>
+          </article>
+        </div>
+      </section>
 
-        <section id="contato" class="content-section">
-            <h2><i class="fas fa-envelope"></i> Contato</h2>
-            <p>Vamos criar algo incrível juntos? Sinta-se à vontade para me contatar!</p>
-            <ul class="contact-list">
-                <li>
-                    <i class="fas fa-envelope highlight"></i> 
-                    <a href="mailto:nicolecafalloni9@gmail.com">nicolecafalloni9@gmail.com</a>
-                </li>
-                <li>
-                    <i class="fab fa-linkedin highlight"></i> 
-                    <a href="https://www.linkedin.com/in/nicole-cafalloni-92a33b248/" target="_blank">LinkedIn</a>
-                </li>
-                <li>
-                    <i class="fab fa-github highlight"></i> 
-                    <a href="https://github.com/nicolecafalloni" target="_blank">GitHub</a>
-                </li>
-            </ul>
-        </section>
+      <section>
+        <h2><i class="fas fa-award"></i> Certificações</h2>
+        <div class="certifications-grid">
+          <div class="certification-item">
+            <a
+              href="#"
+              target="_blank"
+              aria-label="Ver certificado JavaScript Essentials 1"
+            >
+              <img
+                class="img-certificados"
+                src="./img/javascript-essentials-1.png"
+                alt="Certificado JavaScript Essentials 1"
+              />
+              <span class="cert-title">JavaScript Essentials 1</span>
+            </a>
+          </div>
+
+          <div class="certification-item">
+            <a
+              href="#"
+              target="_blank"
+              aria-label="Ver certificado JavaScript Essentials 2"
+            >
+              <img
+                class="img-certificados"
+                src="./img/JavaScript Essentials 2.png"
+                alt="Certificado JavaScript Essentials 2"
+              />
+              <span class="cert-title">JavaScript Essentials 2</span>
+            </a>
+          </div>
+
+          <div class="certification-item">
+            <a
+              href="#"
+              target="_blank"
+              aria-label="Ver certificado Python Essentials 1"
+            >
+              <img
+                class="img-certificados"
+                src="./img/Python Essentials 1.png"
+                alt="Certificado Python Essentials 1"
+              />
+              <span class="cert-title">Python Essentials 1</span>
+            </a>
+          </div>
+
+          <div class="certification-item">
+            <a
+              href="#"
+              target="_blank"
+              aria-label="Ver certificado Python Essentials 1"
+            >
+              <img
+                class="img-certificados"
+                src="./img/JavaScript Essentials 2.png"
+                alt="Certificado Python Essentials 2"
+              />
+              <span class="cert-title">Python Essentials 2</span>
+            </a>
+          </div>
+
+          <div class="certification-item">
+            <a
+              href="#"
+              target="_blank"
+              aria-label="Ver certificado Introduction to Cybersecurity"
+            >
+              <img
+                class="img-certificados"
+                src="./img/Introduction to Cybersecurity.png"
+                alt="Certificado Introduction to Cybersecurity"
+              />
+              <span class="cert-title">Introduction to Cybersecurity</span>
+            </a>
+          </div>
+
+          <div class="certification-item">
+            <a
+              href="#"
+              target="_blank"
+              aria-label="Ver certificado Introduction to IoT"
+            >
+              <img
+                class="img-certificados"
+                src="./img/Introduction to IoT.png"
+                alt="Certificado Introduction to IoT"
+              />
+              <span class="cert-title">Introduction to IoT</span>
+            </a>
+          </div>
+
+          <div class="certification-item">
+            <a
+              href="#"
+              target="_blank"
+              aria-label="Ver certificado A2 English for Developers (Beta)"
+            >
+              <img
+                class="img-certificados" id="img-tamanho"
+                src="./img/Certificação Inglês.png"
+                alt="Certificado A2 English for Developers (Beta)"
+              />
+              <span class="cert-title">A2 English for Developers</span>
+            </a>
+          </div>
+
+          <div class="certification-item">
+            <a
+              href="#"
+              target="_blank"
+              aria-label="Ver certificado Responsive Web Design"
+            >
+              <img
+                class="img-certificados" id="img-tamanho"
+                src="./img/Certificação responsive.png"
+                alt="Certificado Responsive Web Design"
+              />
+              <span class="cert-title">Responsive Web Design</span>
+            </a>
+          </div>
+
+        </div>
+      </section>
+
+      <section id="contato" class="content-section">
+        <h2><i class="fas fa-envelope"></i> Contato</h2>
+        <p>
+          Vamos criar algo incrível juntos? Sinta-se à vontade para me contatar!
+        </p>
+        <ul class="contact-list">
+          <li>
+            <i class="fas fa-envelope highlight"></i>
+            <a href="mailto:nicolecafalloni9@gmail.com"
+              >nicolecafalloni9@gmail.com</a
+            >
+          </li>
+          <li>
+            <i class="fab fa-linkedin highlight"></i>
+            <a
+              href="https://www.linkedin.com/in/nicole-cafalloni-92a33b248/"
+              target="_blank"
+              >LinkedIn</a
+            >
+          </li>
+          <li>
+            <i class="fab fa-github highlight"></i>
+            <a href="https://github.com/nicolecafalloni" target="_blank"
+              >GitHub</a
+            >
+          </li>
+        </ul>
+      </section>
     </main>
 
     <footer>
-        <p>Desenvolvido com Código Limpo | &copy; 2025 Nicole Cafalloni</p>
+      <p>Desenvolvido com Código Limpo | &copy; 2025 Nicole Cafalloni</p>
     </footer>
 
     <script src="./js/script.js"></script>
-</body>
+  </body>
 </html>
